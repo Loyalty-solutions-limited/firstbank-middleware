@@ -5,6 +5,9 @@ use Illuminate\Http\Request;
 
 define('LARAVEL_START', microtime(true));
 
+
+header_remove('X-Powered-By');
+
 /*
 |--------------------------------------------------------------------------
 | Check If The Application Is Under Maintenance
