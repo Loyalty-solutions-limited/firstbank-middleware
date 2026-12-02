@@ -5,5 +5,7 @@ return [
     "POINTS_TO_CASH_APPID" => env("POINTS_TO_CASH_APPID"),
     "POINTS_TO_CASH_APPKEY" => env("POINTS_TO_CASH_APPKEY"),
     "BAP_URL" => env("BAP_URL"),
-    "BAP_API_KEY" => env("BAP_API_KEY")
+    "BAP_API_KEY" => env("BAP_API_KEY"),
+    "LIT_WEBHOOK_URL" => env("LIT_WEBHOOK_URL"),
+    "LIT_WEBHOOK_SECRET" => env("LIT_WEBHOOK_SECRET"),
 ];
