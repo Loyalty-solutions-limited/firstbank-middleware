@@ -56,7 +56,7 @@ class BaseController extends Controller
 
         // $res = Http::withOptions(['verify' => false])->post($url);
 
-        $client = new Client(['verify' => false]);
+        $client = new Client(['verify' => false, 'http_errors' => false]);
         $headers = [
         'Accept' => 'application/xml',
         'Api-Key' => config("externalservices.BAP_API_KEY"),
@@ -75,7 +75,7 @@ class BaseController extends Controller
     {
         $endpoint = config("externalservices.BAP_URL") . $url;
 
-        $client = new Client(['verify' => false]);
+        $client = new Client(['verify' => false, 'http_errors' => false]);
         $headers = [
         'Accept' => 'application/xml',
         'Content-Type' => 'text/xml; charset=UTF8',
